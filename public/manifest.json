@@ -1,0 +1,27 @@
+{
+  "short_name": "KisanMitra",
+  "name": "KisanMitra - Indian Farmer's Friend",
+  "description": "A multilingual platform connecting Indian farmers with local labor, machinery, and agricultural services.",
+  "icons": [
+    {
+      "src": "/kisanmitra_icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any font-relative"
+    },
+    {
+      "src": "/kisanmitra_icon_192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/kisanmitra_icon_512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#065f46",
+  "theme_color": "#065f46",
+  "display": "standalone",
+  "orientation": "portrait"
+}

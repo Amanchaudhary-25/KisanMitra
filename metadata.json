@@ -1,0 +1,6 @@
+{
+  "name": "KisanMitra",
+  "description": "A multilingual platform connecting Indian farmers with local labor, tractor/trolley owners, threshers, and other essential agricultural machinery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
